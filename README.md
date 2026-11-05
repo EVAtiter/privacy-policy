@@ -1,6 +1,6 @@
 # Privacy Policy / プライバシーポリシー
 
-**Last updated / 最終更新日: 2026-09-11**
+**Last updated / 最終更新日: 2026-11-05**
 
 This page is the privacy policy for the apps published by **EVA Titer** that are
 listed in the table below.
@@ -90,7 +90,7 @@ listed in the table below.
 
 ### 8. お問い合わせ
 
-- Email: info@slack-kingdom.com
+- GitHub Issues: https://github.com/EVAtiter/privacy-policy/issues
 
 ---
 
@@ -162,4 +162,4 @@ date at the top of this page is updated.
 
 ### 8. Contact
 
-- Email: info@slack-kingdom.com
+- GitHub Issues: https://github.com/EVAtiter/privacy-policy/issues

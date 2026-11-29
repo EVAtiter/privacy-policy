@@ -1,6 +1,6 @@
 # Privacy Policy / プライバシーポリシー
 
-**Last updated / 最終更新日: 2026-11-05**
+**Last updated / 最終更新日: 2026-11-29**
 
 This page is the privacy policy for the apps published by **EVA Titer** that are
 listed in the table below.
@@ -18,6 +18,7 @@ listed in the table below.
 
 | App / アプリ | Platform | Network / 通信 | Stored on device / 端末内に保存するもの |
 |---|---|---|---|
+| **Gauge Box** | iOS / iPadOS | Only the user's own Mac paired with the app, over the local network or USB<br>アプリとペアリングした利用者自身の Mac のみ（ローカルネットワークまたは USB） | Pairing keys in the Keychain; a random ID for this device; display settings; the layout and images received from the paired Mac<br>キーチェーン内のペアリングの鍵、この端末の ID（乱数）、表示の設定、ペアリングした Mac から受け取ったレイアウトと画像 |
 | **HLS Stream Player** | iOS | Only the streaming server the user enters<br>利用者が入力した配信サーバーのみ | Stream settings; user name and password in the Keychain<br>ストリームの設定、Keychain 内の ID とパスワード |
 
 *New apps are added as rows. / 新しいアプリは行を追加します。*
@@ -55,7 +56,7 @@ listed in the table below.
 アップデートの確認も行いません（更新は App Store など OS の仕組み経由でのみ配信されます）。
 
 通信を行うかどうか、行う場合の相手先はアプリごとに異なります。上の表を参照してください。
-**通信を行うアプリであっても、その相手先は利用者自身が指定したサーバーに限られます。**
+**通信を行うアプリであっても、その相手先は利用者自身が指定したサーバーや機器に限られます。**
 
 > ⚠️ **暗号化されていない接続（http）について**
 >
@@ -126,8 +127,8 @@ statistics.** They do not check for updates either; updates are delivered only t
 the App Store or other operating system mechanisms.
 
 Whether an app communicates at all, and with whom, differs per app; see the table
-above. **Even for apps that do communicate, the destination is limited to a server the
-user specified.**
+above. **Even for apps that do communicate, the destination is limited to a server or
+device the user specified.**
 
 > ⚠️ **About unencrypted (http) connections**
 >

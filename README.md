@@ -1,6 +1,6 @@
 # Privacy Policy / プライバシーポリシー
 
-**Last updated / 最終更新日: 2026-11-29**
+**Last updated / 最終更新日: 2026-12-07**
 
 This page is the privacy policy for the apps published by **EVA Titer** that are
 listed in the table below.
@@ -19,6 +19,7 @@ listed in the table below.
 | App / アプリ | Platform | Network / 通信 | Stored on device / 端末内に保存するもの |
 |---|---|---|---|
 | **Gauge Box** | iOS / iPadOS | Only the user's own Mac paired with the app, over the local network or USB<br>アプリとペアリングした利用者自身の Mac のみ（ローカルネットワークまたは USB） | Pairing keys in the Keychain; a random ID for this device; display settings; the layout and images received from the paired Mac<br>キーチェーン内のペアリングの鍵、この端末の ID（乱数）、表示の設定、ペアリングした Mac から受け取ったレイアウトと画像 |
+| **Gauge Box Plus** | macOS | Only Gauge Box Station on the user's own Macs paired with the app (including the same Mac), over the local network<br>アプリとペアリングした利用者自身の Mac の Gauge Box Station のみ（同じ Mac を含む・ローカルネットワーク） | Pairing keys in the Keychain; a random ID for this app; the pages to show and each window's position, size, and display mode; the last layout received from each paired Mac<br>キーチェーン内のペアリングの鍵、このアプリの ID（乱数）、出すページとウインドウごとの位置・大きさ・表示のしかた、ペアリングした Mac ごとに最後に受け取ったレイアウト |
 | **HLS Stream Player** | iOS | Only the streaming server the user enters<br>利用者が入力した配信サーバーのみ | Stream settings; user name and password in the Keychain<br>ストリームの設定、Keychain 内の ID とパスワード |
 
 *New apps are added as rows. / 新しいアプリは行を追加します。*
